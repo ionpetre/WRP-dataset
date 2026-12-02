@@ -13,7 +13,7 @@ This repository accompanies *Recurring patterns of worry in the World Risk Poll*
 
 There are two companion notebooks, each with explanations, code and saved outputs:
 
-- [Worry alone and its comparison with worry and harm](paper/wrp_shared_worry_only.ipynb) verifies the four-wave clustering, the matched fits, Figure 3 and the held-out-country checks.
+- [Worry alone and its comparison with worry and harm](paper/wrp_shared_worry_only.ipynb) verifies the four-wave clustering and matched fits, reproduces Figures 2 and 3, and checks the held-out results.
 - [Worry and reported harm](paper/wrp_shared_five_clusters.ipynb) verifies the five-cluster recurrence, common Boolean descriptions, changes in frequency and feature influence. Both notebooks distinguish encoded-coordinate sensitivity from original-question influence.
 
 [Reproduction instructions](paper/README.md) describe the dependencies, supplied evidence and optional calculations. Default execution verifies saved aggregate evidence and centres. Both notebooks also contain full primary fitting and selection code, with original settings, seeds, saved results and optional refitting from the documented survey files. Original survey records are obtained separately from the publisher.
