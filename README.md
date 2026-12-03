@@ -1,6 +1,6 @@
 # World Worry Atlas — paper companion
 
-This repository accompanies *Recurring patterns of worry in the World Risk Poll*. It contains the paper's analytical notebooks, saved aggregate evidence and the World Worry Atlas website. The World Risk Poll is produced by Lloyd’s Register Foundation and conducted by Gallup. [Official survey data and documentation](https://github.com/lrfoundation/world_risk_poll_data).
+This repository accompanies *Stable patterns of worry and harm across World Risk Poll surveys*. It contains the paper's analytical notebooks, saved aggregate evidence and the World Worry Atlas website. The World Risk Poll is produced by Lloyd’s Register Foundation and conducted by Gallup. [Official survey data and documentation](https://github.com/lrfoundation/world_risk_poll_data).
 
 ## Explore the findings
 

@@ -1,4 +1,4 @@
-# Companion to *Recurring patterns of worry in the World Risk Poll*
+# Companion to *Stable patterns of worry and harm across World Risk Poll surveys*
 
 The two notebooks below contain the paper's explanations, analytical code and saved outputs. Run All uses supplied aggregate evidence and saved centres. Expensive searches and fitting remain off by default.
 

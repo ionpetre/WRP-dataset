@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this research code and results separately from the original World Risk Poll survey."
-title: "World Worry Atlas: companion code for recurring patterns of worry in the World Risk Poll"
+title: "World Worry Atlas: companion code for Stable patterns of worry and harm across World Risk Poll surveys"
 authors:
   - family-names: Petre
     given-names: Ion
