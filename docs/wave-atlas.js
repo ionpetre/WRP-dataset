@@ -38,9 +38,6 @@
     const rules = years.map(year => report.commonRuleScores[year][index]);
     const rule = rules[0];
     const size = clusters.map((cluster,i) => '<div><dt>' + years[i] + '</dt><dd>' + percent(cluster.share) + '</dd></div>').join('');
-    const ruleDescription = index === 4
-      ? 'Food can be rated at any level. The five other worries are all below “very worried.”'
-      : rule.reading;
     const worried = domains.slice(0,6).map((name,i) =>
       [name, ...clusters.map(c => percent(c.worry[i][2]))]);
     const harm = domains.map((name,i) =>
@@ -59,7 +56,7 @@
       table('Share who answered “very worried”', ['Topic', ...years], worried) +
       '</div><div class="aw-matrix-scroll">' +
       table('Reported harm to self / to someone known', ['Topic', ...years], harm) + '</div></div>' +
-      '<details><summary>Read the exact rule and its scores</summary><p>' + esc(ruleDescription) +
+      '<details><summary>Read the exact rule and its scores</summary><p>' + esc(rule.reading) +
       '</p><p class="atlas-rule-literal">' +
       esc(rule.text) + '</p><p>K counts harm domains involving someone known. V counts very-worried answers. “Not very worried” includes both not worried and somewhat worried.</p>' +
       table('How the same rule describes this cluster', ['Survey', 'Precision', 'Coverage'], performance) +
